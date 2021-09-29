@@ -43,7 +43,7 @@ Visualisator = Graphic = Gfx
 | :- | :- | :-: |
 |msz X Y|msz|Размер карты|
 |bct X Y q q q q q q q|bct X Y|Координаты и список ресурсов клетки карты|
-|<p>bct X Y q q q q q q q \*</p><p>*nbr\_cases*</p>|mct|Координаты и список ресурсов каждой клетки карты|
+|<p>bct X Y q q q q q q q \*</p><p>*nbr\_cases*</p>|mct|Координаты и список ресурсов каждой непустой клетки карты|
 |tna N \* *nbr\_equipes* |tna|Названия команд (team)|
 |pnw #n X Y O L N|-|Подключение нового игрока|
 |ppo #n X Y O|ppo #n|Позиция и направление игрока|
