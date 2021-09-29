@@ -1,5 +1,3 @@
-# zappy API
-
 ## Server - Client
 
 ### Действия
