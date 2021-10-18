@@ -13,8 +13,8 @@
 |Бросить объект|pose \<object>|7/t|ok/ko||
 |Вытолкнуть других игроков из клетки|expulse|7/t|ok/ko|Вытолкнутые клиенты получают сообщение `deplacement <K>\n`|
 |Передать сообщение|broadcast \<text>|7/t|ok|Все прочие клиенты получают сообщение `message <K>, <text>`|
-|Начать ритуал|incantation|300/t|elevation en cours||
-||||niveau actuel: K||
+|Начать ритуал|incantation|0/t|elevation en cours||
+|||300/t|niveau actuel: K|`K` - актуальный уровень после `incantation`|
 |Размножиться|fork|42/t|ok|В результате команды откладывается яйцо, которое вылупится через 600/t.|
 |Количество доступных подключений для команды|connect_nbr|0/t|value||
 |Смерть|||mort||
