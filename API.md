@@ -9,10 +9,10 @@
 |Повернуть налево на 90 градусов|gauche|7/t|ok||
 |Смотреть|voir|7/t|{case1, case2, ...}||
 |Открыть инвентарь|inventaire|1/t|{phiras n, sibur n, ...}||
-|Взять объект|prend <object>|7/t|ok/ko||
-|Бросить объект|pose <object>|7/t|ok/ko||
+|Взять объект|prend \<object>|7/t|ok/ko||
+|Бросить объект|pose \<object>|7/t|ok/ko||
 |Вытолкнуть других игроков из клетки|expulse|7/t|ok/ko|Вытолкнутые клиенты получают сообщение `deplacement <K>\n`|
-|Передать сообщение|broadcast <text>|7/t|ok|Все прочие клиенты получают сообщение `message <K>, <text>`|
+|Передать сообщение|broadcast \<text>|7/t|ok|Все прочие клиенты получают сообщение `message <K>, <text>`|
 |Начать ритуал|incantation|300/t|elevation en cours||
 ||||niveau actuel: K||
 |Размножиться|fork|42/t|ok|В результате команды откладывается яйцо, которое вылупится через 600/t.|
