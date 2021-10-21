@@ -44,7 +44,7 @@
 |||wait 42/t|
 ||ok||
 |||wait 600/t|
-||egg hatched \<team-name> \<token>||
+||egg_hatched \<team-name> \<token>||
 |||forking, далее сообщения от нового клиента|
 ||BIENVENUE||
 |\<team-name> \<token>|||
