@@ -139,8 +139,8 @@ Visualisator = Graphic = Gfx
 |Влево|ppo #n X Y O|-|
 |Смотреть(взгляд, осмотреть ?????)|-|-|
 |Инвентарь|-|-|
-|Взять ресурс|<p>pgt #n i</p><p>pin #n X Y q q q q q q q bct X Y q q q q q q q</p>|-|
-|Бросить ресурс|<p>pdr #n i</p><p>pin #n X Y q q q q q q q bct X Y q q q q q q q</p>|-|
+|Взять ресурс|<p>pgt #n i</p><p>pin #n X Y q q q q q q q</p><p>bct X Y q q q q q q q</p>|-|
+|Бросить ресурс|<p>pdr #n i</p><p>pin #n X Y q q q q q q q</p><p>bct X Y q q q q q q q</p>|-|
 |Выгнать с квадрата|<p>pex #n</p><p>ppo #n X Y O</p><p>…</p><p>ppo #n X Y O</p>|-|
 |Сообщение|pbc #n M|-|
 |Начать выполнение заклинания|pic X Y L #n #n ...|-|
